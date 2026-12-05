@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headscore"
+version = "0.1.0"
+description = "Grade a website's security headers — HSTS, CSP, framing and more — with an A+ to F score and copy-paste fixes"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Krrish", email = "codewithkrrish7@gmail.com" }]
+keywords = ["security", "headers", "hsts", "csp", "audit", "cli", "devops"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/codewithkrrish/headscore"
+Repository = "https://github.com/codewithkrrish/headscore"
+
+[project.scripts]
+headscore = "headscore.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["headscore*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
